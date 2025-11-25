@@ -1,0 +1,113 @@
+@font-face {
+    font-family: zhain;
+    src: url(Zain/Zain-Regular.ttf);
+    font-weight: 400;
+}
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+body{
+    background-color: #222438;
+    margin: 0;
+    font-family: zhain;
+}
+main{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-image: repeating-linear-gradient(
+        to bottom, transparent 0 50px,
+        #fff1 50px 51px
+    );
+    position: relative;
+}
+form{
+    background: #eee;
+    width: max-content;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 24px;
+    display: flex;
+    gap: 10px;
+}
+form input, button{
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    font-size: x-large;
+    cursor: pointer;
+}
+form input::-webkit-color-swatch-wrapper{
+    padding: 0;
+}
+form input::-webkit-color-swatch{
+    border-radius: 50%;
+}
+
+#list textarea{
+    all: unset;
+    color: #d6d6d6;
+    line-height: 20px;
+    padding: 0 .5rem;
+    width: 100%;
+    margin-top: .5rem;
+}
+#judul{
+    color: #d6d6d6;
+    padding-left: .5rem;
+}
+#list input{
+    all: unset;
+    width: 70%;
+    padding: 0 .5rem;    
+    color: #d6d6d6;
+}
+#list .note{
+    width: 300px;
+    background-color: #333;
+    border-top: 30px solid #e6b905;
+    border-radius: 10px;
+    box-shadow: 0 20px 50px #0004;
+    padding: 10px;
+    position: absolute;
+    top: 60px;
+    left: 50px;
+}
+#list .note .close{
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    height: 30px;
+    font-family: cursive;
+    font-size: large;
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+#list .note #aksi {
+    position: absolute;
+    bottom: 100% !important;
+    left: 15px !important;
+    color: unset;
+    display: flex;
+    gap: 10px;
+}
+#aksi span{
+    position: relative !important;    
+    font-size: 14px !important;
+    cursor: pointer;
+}
+#aksi span:hover{
+    text-decoration: underline;
+    text-underline-offset: 2px;    
+    transition: all .3s;
+}
+#aksi div{
+    width: .1rem;
+    height: 18px;
+    background-color: #020202;
+}
